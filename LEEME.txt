@@ -1,0 +1,21 @@
+VELZIA — SITIO WEB INICIAL
+
+CONTENIDO
+- index.html: página principal.
+- styles.css: estilos adaptables a móviles y escritorio.
+- assets/velzia-logo.png: logo entregado para VELZIA.
+- assets/velzia-banner.png: banner entregado para VELZIA.
+
+PUBLICACIÓN
+1. Descomprime el ZIP.
+2. Sube el contenido de la carpeta velzia_web a la raíz pública de tu hosting (por ejemplo, public_html).
+3. Comprueba que index.html quede en la raíz y que la carpeta assets se mantenga junto a él.
+4. Conecta el dominio y activa HTTPS desde tu proveedor de hosting.
+
+IMPORTANTE — REVISIÓN DOCUMENTAL
+- El certificado proporcionado en esta conversación muestra la página 1 de 7. Este sitio es un borrador inicial y NO debe considerarse una auditoría completa ni estar listo para solicitar la verificación de Meta.
+- El certificado visible registra VELZIA S.A.S, NIT 830040138-1, dirección en Cali, correo Contacto@velzia.site y teléfono 3000829335.
+- En la página visible del certificado no aparece un campo independiente de página web. El dominio velzia.site se observa como parte del correo electrónico; no se afirma aquí que el dominio web esté registrado, controlado o verificado por la empresa. Confirma esto y revisa las páginas restantes del certificado antes de usarlo en el proceso de Meta.
+- El catálogo está marcado como próximamente porque no se suministraron productos, precios ni fotografías de productos. No se inventaron productos, testimonios, certificaciones, clientes ni condiciones comerciales.
+- El banner suministrado contiene mensajes promocionales que no se han reproducido como afirmaciones adicionales en el texto de la web.
+- Revisa la información y completa el catálogo, políticas de compra, envíos, cambios, devoluciones y tratamiento de datos según las condiciones reales de la empresa antes de abrir la tienda al público.
